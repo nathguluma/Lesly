@@ -1,0 +1,10 @@
+@use "../utilities/variables" as *;
+
+.p-footer {
+  color: $color-accent-footer;
+}
+
+.contrato-todosi {
+  border: 10px solid $color-border-strong;
+  background-color: $color-bg-highlight;
+}

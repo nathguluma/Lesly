@@ -1,0 +1,14 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.btn {
+  &:hover {
+    color: $color-primary;
+  }
+
+  @include estado-interactivo($color-border-strong, $color-bg-header, $color-primary);
+}
+
+button {
+  @include estado-interactivo($color-border-strong, $color-bg-header, $color-primary);
+}

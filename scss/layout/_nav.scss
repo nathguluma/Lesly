@@ -1,0 +1,36 @@
+@use "../utilities/variables" as *;
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+}
+
+.nav-ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar-nav .nav-link {
+  &:hover {
+    color: $color-primary;
+  }
+
+  &:focus {
+    outline: 3px solid $color-border-strong;
+    outline-offset: 2px;
+  }
+
+  &:active {
+    background-color: $color-bg-header;
+    color: $color-primary;
+  }
+}

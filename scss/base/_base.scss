@@ -1,0 +1,14 @@
+@use "../utilities/variables" as *;
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: $color-bg-body;
+  color: $color-text-base;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+figure {
+  text-align: center;
+  margin: 20px 0;
+}

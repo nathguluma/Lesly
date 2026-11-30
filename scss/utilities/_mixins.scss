@@ -1,0 +1,18 @@
+@mixin caja-borde($borde-color, $radio: 5px, $padding: 20px, $margen-inferior: 20px) {
+  margin-bottom: $margen-inferior;
+  padding: $padding;
+  border: 1px solid $borde-color;
+  border-radius: $radio;
+}
+
+@mixin estado-interactivo($color-borde-foco, $fondo-activo, $color-activo) {
+  &:focus {
+    outline: 3px solid $color-borde-foco;
+    outline-offset: 2px;
+  }
+
+  &:active {
+    background-color: $fondo-activo;
+    color: $color-activo;
+  }
+}

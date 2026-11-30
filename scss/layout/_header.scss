@@ -1,0 +1,9 @@
+@use "../utilities/variables" as *;
+
+header {
+  background-color: $color-bg-header;
+  padding: 15px 0;
+  text-align: center;
+  border-bottom: 2px solid $color-border;
+  width: 100%;
+}
