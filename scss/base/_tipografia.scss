@@ -1,30 +1,40 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+@mixin centrado {
+  text-align: center;
+}
+
+h1,
+h2,
+h3,
+p,
+ol,
+li {
+  @include centrado;
+}
 
 h1 {
   color: $color-primary;
   font-size: 2.2rem;
   font-weight: 700;
-  text-align: center;
 }
 
 h2 {
   color: $color-primary;
   font-size: 1.7rem;
   font-weight: 600;
-  text-align: center;
 }
 
 h3 {
   color: $color-text-subtitle;
   font-size: 1.3rem;
   font-weight: 500;
-  text-align: center;
 }
 
 ol {
   color: $color-secondary;
   list-style-position: inside;
-  text-align: center;
   padding: 0;
   font-size: 1.3rem;
 
@@ -33,23 +43,12 @@ ol {
   }
 }
 
-li {
-  text-align: center;
-
-  div {
-    text-align: center;
-  }
+li > div {
+  @include centrado;
 }
 
 strong {
   color: $color-primary;
   font-weight: 400;
   font-size: 1.5rem;
-}
-
-p {
-  color: $color-text-dark;
-  font-size: 1.4rem;
-  font-weight: 400;
-  text-align: center;
 }

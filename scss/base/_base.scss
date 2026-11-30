@@ -1,9 +1,16 @@
 @use "../utilities/variables" as *;
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   font-family: "Montserrat", sans-serif;
   background-color: $color-bg-body;
   color: $color-text-base;
+  margin: 0;
   width: 100%;
   overflow-x: hidden;
 }
