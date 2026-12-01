@@ -1,29 +1,34 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+h1,
+h2,
+h3,
+p,
+ol,
+li {
+  text-align: center;
+}
+
 h1 {
   color: #831843;
   font-size: 2.2rem;
   font-weight: 700;
-  text-align: center;
 }
 
 h2 {
   color: #831843;
   font-size: 1.7rem;
   font-weight: 600;
-  text-align: center;
 }
 
 h3 {
   color: #2e1f2d;
   font-size: 1.3rem;
   font-weight: 500;
-  text-align: center;
 }
 
 ol {
   color: #7b1b8f;
   list-style-position: inside;
-  text-align: center;
   padding: 0;
   font-size: 1.3rem;
 }
@@ -31,10 +36,7 @@ ol li {
   font-size: 1.3rem;
 }
 
-li {
-  text-align: center;
-}
-li div {
+li > div {
   text-align: center;
 }
 
@@ -44,17 +46,17 @@ strong {
   font-size: 1.5rem;
 }
 
-p {
-  color: #200720;
-  font-size: 1.4rem;
-  font-weight: 400;
-  text-align: center;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 body {
   font-family: "Montserrat", sans-serif;
   background-color: #fdf4ff;
   color: #2b2b2b;
+  margin: 0;
   width: 100%;
   overflow-x: hidden;
 }
@@ -111,6 +113,28 @@ header {
   background-color: #d9a1e6;
   color: #831843;
 }
+.navbar-nav .nav-link.active {
+  background-color: #d9a1e6;
+  color: #831843;
+  font-weight: 700;
+  border-radius: 6px;
+}
+
+.custom-navbar {
+  background-color: #7b1b8f;
+}
+
+.custom-brand {
+  color: #831843;
+  font-weight: bold;
+}
+.custom-brand:hover, .custom-brand:focus {
+  color: #831843;
+}
+
+button, .btn {
+  cursor: pointer;
+}
 
 .btn:hover {
   color: #831843;
@@ -166,6 +190,11 @@ button:active {
   width: 100%;
   max-width: 100%;
   text-align: center;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.juego-card:hover {
+  transform: translateY(-3px);
+  border-color: #831843;
 }
 .juego-card h3 {
   color: #831843;

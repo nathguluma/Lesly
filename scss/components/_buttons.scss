@@ -1,7 +1,13 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
+%base-interactivo {
+  cursor: pointer;
+}
+
 .btn {
+  
+  @extend %base-interactivo;
   &:hover {
     color: $color-primary;
   }
@@ -10,5 +16,7 @@
 }
 
 button {
+  @extend %base-interactivo;
+
   @include estado-interactivo($color-border-strong, $color-bg-header, $color-primary);
 }
