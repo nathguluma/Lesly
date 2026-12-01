@@ -46,17 +46,10 @@ strong {
   font-size: 1.5rem;
 }
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
 body {
   font-family: "Montserrat", sans-serif;
   background-color: #fdf4ff;
   color: #2b2b2b;
-  margin: 0;
   width: 100%;
   overflow-x: hidden;
 }
@@ -64,6 +57,10 @@ body {
 figure {
   text-align: center;
   margin: 20px 0;
+  transition: transform 0.25s ease;
+}
+figure:hover {
+  transform: translateY(-3px) scale(1.03);
 }
 
 header {
@@ -121,7 +118,7 @@ header {
 }
 
 .custom-navbar {
-  background-color: #7b1b8f;
+  background-color: #d9a1e6;
 }
 
 .custom-brand {
