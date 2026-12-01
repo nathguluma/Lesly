@@ -1,0 +1,20 @@
+@keyframes giroRuleta {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.images-1 {
+  img:hover {
+    animation-name: giroRuleta;
+    animation-duration: 0.4s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 1;
+  }
+}
