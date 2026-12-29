@@ -42,3 +42,10 @@ button {
     2px
   );
 }
+button.btn.btn-pedido,
+a.btn.btn-pedido {
+  background-color: $color-primary;
+  color: $color-bg-body;
+  border-color: $color-primary;
+  font-size: 1.1rem;
+}
