@@ -1,7 +1,7 @@
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
 h1,
 h2,
 h3,
+h4,
 p,
 ol,
 li {
@@ -26,6 +26,12 @@ h3 {
   font-weight: 500;
 }
 
+h4 {
+  color: #7b1b8f;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
 ol {
   color: #7b1b8f;
   list-style-position: inside;
@@ -42,15 +48,13 @@ li > div {
 
 strong {
   color: #831843;
-  font-weight: 400;
-  font-size: 1.5rem;
+  font-weight: 700;
 }
 
 body {
   font-family: "Montserrat", sans-serif;
   background-color: #fdf4ff;
   color: #2b2b2b;
-  width: 100%;
   overflow-x: hidden;
 }
 
@@ -110,12 +114,6 @@ header {
   background-color: #d9a1e6;
   color: #831843;
 }
-.navbar-nav .nav-link.active {
-  background-color: #d9a1e6;
-  color: #831843;
-  font-weight: 700;
-  border-radius: 6px;
-}
 
 .custom-navbar {
   background-color: #d9a1e6;
@@ -129,12 +127,16 @@ header {
   color: #831843;
 }
 
-button, .btn {
+.btn, button {
   cursor: pointer;
 }
 
 .btn:hover {
   color: #831843;
+  transition: translateY(-2px);
+}
+.btn:active {
+  transform: translateY(0) scale(0.98);
 }
 .btn:focus {
   outline: 3px solid #b180b9;
@@ -145,6 +147,15 @@ button, .btn {
   color: #831843;
 }
 
+button {
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+button:hover {
+  transform: translateY(-1px);
+}
+button:active {
+  transform: scale(0.98);
+}
 button:focus {
   outline: 3px solid #b180b9;
   outline-offset: 2px;
@@ -152,6 +163,14 @@ button:focus {
 button:active {
   background-color: #d9a1e6;
   color: #831843;
+}
+
+button.btn.btn-pedido,
+a.btn.btn-pedido {
+  background-color: #831843;
+  color: #fdf4ff;
+  border-color: #831843;
+  font-size: 1.1rem;
 }
 
 .images-1 img {
@@ -219,24 +238,17 @@ button:active {
   width: 100%;
 }
 
-.datos {
-  margin-bottom: 15px;
-  border: none;
-  padding: 0;
-}
-.datos label {
-  display: block;
-  margin-bottom: 5px;
-  font-weight: bold;
-}
 .datos input,
 .datos select,
 .datos textarea {
-  width: 100%;
-  padding: 10px;
-  border: 1px solid #d68eab;
-  border-radius: 5px;
-  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.datos input:focus,
+.datos select:focus,
+.datos textarea:focus {
+  outline: none;
+  border-color: #b180b9;
+  box-shadow: 0 0 0 3px rgba(177, 128, 185, 0.25);
 }
 
 .juego-section {
@@ -300,6 +312,30 @@ button:active {
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "hero hero" "info image";
   }
+}
+
+.titulo-catalogo,
+.subtitulo-marca,
+.texto-acento {
+  color: #831843;
+}
+
+.badge-marca {
+  background-color: #831843;
+  color: #fdf4ff;
+}
+
+.incluye-box {
+  background-color: #fff0f6;
+}
+
+.modalidad-detalle {
+  border-color: #831843;
+}
+
+.btn-pedido {
+  background-color: #831843;
+  font-size: 1.1rem;
 }
 
 /*# sourceMappingURL=styles.css.map */

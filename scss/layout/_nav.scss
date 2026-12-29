@@ -24,15 +24,14 @@
   &:hover {
     color: $color-primary;
   }
-
-  @include estado-interactivo($color-border-strong, $color-bg-header, $color-primary);
-
-  &.active {
-    background-color: $color-bg-header;
-    color: $color-primary;
-    font-weight: 700;
-    border-radius: 6px;
-  }
+  @include estado-interactivo(
+  $color-border-strong,
+  $color-bg-header,
+  $color-primary,
+  3px,
+  solid,
+  2px
+);
 }
 
 .custom-navbar {

@@ -10,11 +10,43 @@
   }
 }
 
+@keyframes entradaSuave {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .images-1 {
   img:hover {
     animation-name: giroRuleta;
     animation-duration: 0.4s;
     animation-timing-function: ease-in;
     animation-iteration-count: 1;
+  }
+}
+
+.anim-entrada {
+  animation: entradaSuave 0.45s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .images-1 img:hover,
+  .anim-entrada {
+    animation: none;
+    transition: none;
+  }
+
+  .juego-card,
+  .btn,
+  button,
+  figure,
+  .datos input,
+  .datos select,
+  .datos textarea {
+    transition: none;
   }
 }

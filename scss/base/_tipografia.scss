@@ -1,18 +1,13 @@
 @use "../utilities/variables" as *;
-@use "../utilities/mixins" as *;
-
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
-@mixin centrado {
-  text-align: center;
-}
 
 h1,
 h2,
 h3,
+h4,
 p,
 ol,
 li {
-  @include centrado;
+  text-align: center;
 }
 
 h1 {
@@ -33,6 +28,12 @@ h3 {
   font-weight: 500;
 }
 
+h4 {
+  color: $color-secondary;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
 ol {
   color: $color-secondary;
   list-style-position: inside;
@@ -45,11 +46,10 @@ ol {
 }
 
 li > div {
-  @include centrado;
+  text-align: center;
 }
 
 strong {
   color: $color-primary;
-  font-weight: 400;
-  font-size: 1.5rem;
+  font-weight: 700;
 }
