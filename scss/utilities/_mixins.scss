@@ -1,14 +1,28 @@
-@mixin caja-borde($borde-color, $radio: 5px, $padding: 20px, $margen-inferior: 20px) {
+@mixin caja-borde(
+  $borde-color,
+  $radio,
+  $padding,
+  $margen-inferior,
+  $borde-ancho,
+  $borde-estilo
+) {
   margin-bottom: $margen-inferior;
   padding: $padding;
-  border: 1px solid $borde-color;
+  border: $borde-ancho $borde-estilo $borde-color;
   border-radius: $radio;
 }
 
-@mixin estado-interactivo($color-borde-foco, $fondo-activo, $color-activo) {
+@mixin estado-interactivo(
+  $color-borde-foco,
+  $fondo-activo,
+  $color-activo,
+  $outline-ancho,
+  $outline-estilo,
+  $outline-offset
+) {
   &:focus {
-    outline: 3px solid $color-borde-foco;
-    outline-offset: 2px;
+    outline: $outline-ancho $outline-estilo $color-borde-foco;
+    outline-offset: $outline-offset;
   }
 
   &:active {

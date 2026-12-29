@@ -69,34 +69,26 @@
   width: 100%;
 }
 
-.datos {
-  margin-bottom: 15px;
-  border: none;
-  padding: 0;
-
-  label {
-    display: block;
-    margin-bottom: 5px;
-    font-weight: bold;
-  }
-
+.datos  {
   input,
   select,
   textarea {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid $color-border;
-    border-radius: 5px;
-    font-size: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+    &:focus {
+      outline: none;
+      border-color: $color-border-strong;
+      box-shadow: 0 0 0 3px rgba($color-border-strong, 0.25);
+    }
   }
 }
 
 .juego-section {
-  @include caja-borde($color-border);
+    @include caja-borde($color-border, 5px, 20px, 20px, 1px, solid);
 }
 
 .presentation {
-  @include caja-borde($color-border);
+  @include caja-borde($color-border, 5px, 20px, 20px, 1px, solid);
 }
 
 .pedido {
@@ -157,4 +149,27 @@
       "hero hero"
       "info image";
   }
+}
+.titulo-catalogo,
+.subtitulo-marca,
+.texto-acento {
+  color: $color-primary;
+}
+
+.badge-marca {
+  background-color: $color-primary;
+  color: $color-bg-body;
+}
+
+.incluye-box {
+  background-color: $color-bg-incluye;
+}
+
+.modalidad-detalle {
+  border-color: $color-primary;
+}
+
+.btn-pedido {
+  background-color: $color-primary;
+  font-size: 1.1rem;
 }

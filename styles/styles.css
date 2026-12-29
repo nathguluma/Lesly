@@ -114,12 +114,6 @@ header {
   background-color: #d9a1e6;
   color: #831843;
 }
-.navbar-nav .nav-link.active {
-  background-color: #d9a1e6;
-  color: #831843;
-  font-weight: 700;
-  border-radius: 6px;
-}
 
 .custom-navbar {
   background-color: #d9a1e6;
@@ -133,7 +127,7 @@ header {
   color: #831843;
 }
 
-button, .btn {
+.btn, button {
   cursor: pointer;
 }
 
